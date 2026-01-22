@@ -146,7 +146,7 @@ const HomePage = () => {
               index === currentSlide ? 'opacity-100' : 'opacity-0'
             }`}
           >
-            <div className="absolute inset-0 bg-gradient-to-r from-dark-teal/90 via-dark-teal/70 to-transparent z-10"></div>
+            <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/60 to-transparent z-10"></div>
             <img
               src={slide.image}
               alt={slide.title}
@@ -156,21 +156,21 @@ const HomePage = () => {
               <div className="container mx-auto px-6">
                 <div className="max-w-2xl">
                   <div className="mb-6 flex items-center">
-                    <span className="text-gold-light text-sm tracking-widest font-light italic">
+                    <span className="text-gold text-sm tracking-widest font-light italic">
                       {slide.subtitle}
                     </span>
                   </div>
-                  <h2 className="text-6xl md:text-8xl font-light tracking-wider text-gold mb-8 leading-tight">
+                  <h2 className="text-6xl md:text-8xl font-light tracking-wider text-white mb-8 leading-tight drop-shadow-2xl">
                     {slide.title.split(' ').map((word, i) => (
                       <span key={i} className="block">{word}</span>
                     ))}
                   </h2>
-                  <p className="text-lg text-gold-light leading-relaxed mb-10 max-w-xl">
+                  <p className="text-lg text-white leading-relaxed mb-10 max-w-xl drop-shadow-lg">
                     {slide.description}
                   </p>
                   <Button 
                     variant="outline" 
-                    className="border-2 border-gold text-gold hover:bg-gold hover:text-dark-teal transition-all px-8 py-6 text-sm tracking-widest"
+                    className="border-2 border-gold text-gold hover:bg-gold hover:text-dark-teal transition-all px-8 py-6 text-sm tracking-widest font-medium"
                   >
                     VIEW MORE
                   </Button>
