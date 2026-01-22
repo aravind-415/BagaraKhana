@@ -183,13 +183,13 @@ const HomePage = () => {
         {/* Slider Controls */}
         <button
           onClick={prevSlide}
-          className="absolute left-8 top-1/2 -translate-y-1/2 z-30 text-gold hover:text-gold-light transition-colors"
+          className="absolute left-8 top-1/2 -translate-y-1/2 z-30 text-white hover:text-gold transition-colors drop-shadow-lg"
         >
           <ChevronLeft className="w-12 h-12" />
         </button>
         <button
           onClick={nextSlide}
-          className="absolute right-8 top-1/2 -translate-y-1/2 z-30 text-gold hover:text-gold-light transition-colors"
+          className="absolute right-8 top-1/2 -translate-y-1/2 z-30 text-white hover:text-gold transition-colors drop-shadow-lg"
         >
           <ChevronRight className="w-12 h-12" />
         </button>
@@ -200,8 +200,8 @@ const HomePage = () => {
             <button
               key={index}
               onClick={() => setCurrentSlide(index)}
-              className={`text-sm tracking-wider ${
-                index === currentSlide ? 'text-gold' : 'text-gold-light/50'
+              className={`text-sm tracking-wider font-medium ${
+                index === currentSlide ? 'text-gold' : 'text-white/70'
               }`}
             >
               {index + 1}
