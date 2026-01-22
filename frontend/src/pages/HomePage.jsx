@@ -110,21 +110,21 @@ const HomePage = () => {
   return (
     <div className="min-h-screen bg-dark-teal text-gold-light">
       {/* Header */}
-      <header className="fixed top-0 left-0 right-0 z-50 bg-dark-teal/95 backdrop-blur-sm border-b border-gold-dark/20">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-dark-teal/98 backdrop-blur-sm border-b border-gold/30 shadow-lg">
         <div className="container mx-auto px-6 py-6">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-3">
-              <div className="w-12 h-12 border-2 border-gold flex items-center justify-center">
+              <div className="w-12 h-12 border-2 border-gold flex items-center justify-center bg-dark-teal/50">
                 <span className="text-2xl">🍛</span>
               </div>
-              <h1 className="text-xl tracking-widest font-light">BHAGARA KHANA</h1>
+              <h1 className="text-xl tracking-widest font-light text-gold">BHAGARA KHANA</h1>
             </div>
             <nav className="hidden md:flex items-center space-x-8">
-              <a href="#" className="text-gold hover:text-gold-light transition-colors tracking-wider text-sm">HOME</a>
-              <button onClick={() => scrollToSection('menu')} className="text-gold-light hover:text-gold transition-colors tracking-wider text-sm">MENU</button>
-              <button onClick={() => scrollToSection('about')} className="text-gold-light hover:text-gold transition-colors tracking-wider text-sm">ABOUT</button>
-              <button onClick={() => scrollToSection('reviews')} className="text-gold-light hover:text-gold transition-colors tracking-wider text-sm">REVIEWS</button>
-              <button onClick={() => scrollToSection('contact')} className="text-gold-light hover:text-gold transition-colors tracking-wider text-sm">CONTACT</button>
+              <a href="#" className="text-gold hover:text-white transition-colors tracking-wider text-sm font-medium">HOME</a>
+              <button onClick={() => scrollToSection('menu')} className="text-gold hover:text-white transition-colors tracking-wider text-sm font-medium">MENU</button>
+              <button onClick={() => scrollToSection('about')} className="text-gold hover:text-white transition-colors tracking-wider text-sm font-medium">ABOUT</button>
+              <button onClick={() => scrollToSection('reviews')} className="text-gold hover:text-white transition-colors tracking-wider text-sm font-medium">REVIEWS</button>
+              <button onClick={() => scrollToSection('contact')} className="text-gold hover:text-white transition-colors tracking-wider text-sm font-medium">CONTACT</button>
             </nav>
             <button className="md:hidden text-gold">
               <div className="space-y-1.5">
