@@ -229,30 +229,30 @@ const HomePage = () => {
       <section id="about" className="py-24 bg-darker-teal">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-4xl mx-auto">
-            <p className="text-gold-light text-sm tracking-widest mb-4 font-light italic">Our Story</p>
-            <div className="flex items-center justify-center gap-4 mb-8">
-              <span className="text-gold text-xl">✕✕</span>
+            <p className="text-gold-light text-sm tracking-widest mb-4 font-light italic animate-fadeIn">Our Story</p>
+            <div className="flex items-center justify-center gap-4 mb-8 animate-scaleIn" style={{ animationDelay: '0.2s' }}>
+              <span className="text-gold text-xl animate-pulse">✕✕</span>
               <h3 className="text-5xl md:text-6xl font-light tracking-wider text-gold">ABOUT US</h3>
-              <span className="text-gold text-xl">✕✕</span>
+              <span className="text-gold text-xl animate-pulse">✕✕</span>
             </div>
-            <p className="text-gold-light leading-relaxed text-lg mb-6">
+            <p className="text-gold-light leading-relaxed text-lg mb-6 animate-fadeInUp" style={{ animationDelay: '0.4s' }}>
               At Bhagara Khana, we bring the authentic taste of Telangana and Hyderabadi wedding-style cuisine right to your doorstep. Our recipes have been passed down through generations, each dish prepared with the same care and love as a home-cooked meal.
             </p>
-            <p className="text-gold-light leading-relaxed text-lg">
+            <p className="text-gold-light leading-relaxed text-lg animate-fadeInUp" style={{ animationDelay: '0.6s' }}>
               We source only the finest ingredients - premium basmati rice, fresh spices ground daily, and quality meat from trusted suppliers. Every biryani is slow-cooked to perfection, every curry simmered with patience, ensuring that each bite transports you to the heart of Hyderabad's rich culinary heritage.
             </p>
           </div>
 
           {/* Image Grid with Decorative Pattern */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-            <div className="h-96">
+            <div className="h-96 overflow-hidden animate-slideInLeft" style={{ animationDelay: '0.8s' }}>
               <img
                 src="https://images.unsplash.com/photo-1710091691802-7dedb8af9a77?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxJbmRpYW4lMjBjdXJyeXxlbnwwfHx8fDE3NjkwNjA4ODF8MA&ixlib=rb-4.1.0&q=85"
                 alt="Restaurant Interior"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
               />
             </div>
-            <div className="h-96 flex items-center justify-center">
+            <div className="h-96 flex items-center justify-center animate-scaleIn" style={{ animationDelay: '1s' }}>
               <svg className="w-full h-full opacity-30" viewBox="0 0 200 400">
                 {[...Array(8)].map((_, row) => (
                   [...Array(4)].map((_, col) => (
@@ -267,11 +267,11 @@ const HomePage = () => {
                 ))}
               </svg>
             </div>
-            <div className="h-96">
+            <div className="h-96 overflow-hidden animate-slideInRight" style={{ animationDelay: '0.8s' }}>
               <img
                 src="https://images.pexels.com/photos/33947401/pexels-photo-33947401.jpeg"
                 alt="Food Preparation"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
               />
             </div>
           </div>
