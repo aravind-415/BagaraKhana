@@ -154,23 +154,30 @@ const HomePage = () => {
             />
             <div className="absolute inset-0 z-20 flex items-center">
               <div className="container mx-auto px-6">
-                <div className="max-w-2xl">
+                <div className="max-w-2xl animate-fadeInUp">
                   <div className="mb-6 flex items-center">
-                    <span className="text-gold text-sm tracking-widest font-light italic">
+                    <span className="text-gold text-sm tracking-widest font-light italic animate-slideInLeft">
                       {slide.subtitle}
                     </span>
                   </div>
                   <h2 className="text-6xl md:text-8xl font-light tracking-wider text-white mb-8 leading-tight drop-shadow-2xl">
                     {slide.title.split(' ').map((word, i) => (
-                      <span key={i} className="block">{word}</span>
+                      <span 
+                        key={i} 
+                        className="block animate-slideInLeft"
+                        style={{ animationDelay: `${i * 0.1}s` }}
+                      >
+                        {word}
+                      </span>
                     ))}
                   </h2>
-                  <p className="text-lg text-white leading-relaxed mb-10 max-w-xl drop-shadow-lg">
+                  <p className="text-lg text-white leading-relaxed mb-10 max-w-xl drop-shadow-lg animate-fadeIn" style={{ animationDelay: '0.4s' }}>
                     {slide.description}
                   </p>
                   <Button 
                     variant="outline" 
-                    className="border-2 border-gold text-gold hover:bg-gold hover:text-dark-teal transition-all px-8 py-6 text-sm tracking-widest font-medium"
+                    className="border-2 border-gold text-gold hover:bg-gold hover:text-dark-teal transition-all duration-300 px-8 py-6 text-sm tracking-widest font-medium hover:scale-105 hover:shadow-2xl animate-fadeIn"
+                    style={{ animationDelay: '0.6s' }}
                   >
                     VIEW MORE
                   </Button>
